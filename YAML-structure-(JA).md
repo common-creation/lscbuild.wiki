@@ -1,5 +1,3 @@
-# YAMLの構造
-
 ## version
 
 ```yaml
