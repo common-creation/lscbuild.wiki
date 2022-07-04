@@ -74,13 +74,13 @@ jobs:
 
 ## job.steps[].if
 
-### job.steps[].if.directory.exists
+### job.steps[].if[].directory.exists
 
-### job.steps[].if.directory.missing
+### job.steps[].if[].directory.missing
 
-### job.steps[].if.file.exists
+### job.steps[].if[].file.exists
 
-### job.steps[].if.file.missing
+### job.steps[].if[].file.missing
 
 ## job.shell
 
