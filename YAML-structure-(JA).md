@@ -26,8 +26,11 @@ jobs:
 jobs:
   foo:
     steps:
-      - foo: bar
-      - hoge: huga
+      - cmd: n lts
+      - cmd: yarn install
+      - cmd: yarn test
+      - cmd: yarn build
+　　　　- cmd: aws s3 sync ./dist/ s3://hoge-bucket/
 ```
 
 ジョブ中に実行する操作を配列で指定します。
