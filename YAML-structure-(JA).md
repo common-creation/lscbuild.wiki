@@ -207,7 +207,7 @@ jobs:
     env:
       - DEPLOY_ENV=dev
     steps:
-      - cmd: ${DEPLOY_ENV}.env .env
+      - cmd: cp ${DEPLOY_ENV}.env .env
       - cmd: yarn build
       - cmd: yarn deploy
 ```
